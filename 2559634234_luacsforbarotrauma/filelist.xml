@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<contentpackage name="LuaCsForBarotrauma" modversion="1.0.116" corepackage="False" steamworkshopid="2559634234" gameversion="1.13.4.0" expectedhash="1567050C757244D8A9AC6F43C3B8643E">
+  <ServerExecutable file="%ModDir%/Binary/DedicatedServer.exe" />
+  <Text file="%ModDir%/Texts/English.xml" />
+  <UIStyle file="%ModDir%/Style.xml" />
+</contentpackage>
